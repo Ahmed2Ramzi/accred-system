@@ -1,0 +1,8 @@
+{
+  "builds": [
+    {
+      "src": "accreditation-system-v3.jsx",
+      "use": "@vercel/static-build"
+    }
+  ]
+}
